@@ -82,7 +82,7 @@ while True:
             count_cancelled = 0  
 
             for order in order_list:
-                order_status = order.split("-")[1]
+                order_status = order.split(" - ")[1]
 
                 if order_status == "PENDING":
                     count_pending += 1
